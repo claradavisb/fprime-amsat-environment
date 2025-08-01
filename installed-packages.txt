@@ -1,0 +1,13 @@
+build-essential            install
+cmake                      install
+git                        install
+python3                    install
+python3-pip                install
+python3-venv               install
+pkg-config                 install
+libasound2-dev             install
+alsa-utils                 install
+vim                        install
+curl                       install
+wget                       install
+net-tools                  install
